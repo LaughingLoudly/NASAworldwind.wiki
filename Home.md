@@ -7,6 +7,7 @@
 dfasdf`
 
 # 哈哈
+
 `[root@localhost my daily]# parted
 GNU Parted 2.3
 使用 /dev/sda
