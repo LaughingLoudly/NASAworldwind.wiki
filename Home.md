@@ -8,7 +8,7 @@ dfasdf`
 
 # 哈哈
 
-`[root@localhost my daily]# parted
+`[root@localhost my daily]# parted> 
 GNU Parted 2.3
 使用 /dev/sda
 Welcome to GNU Parted! Type 'help' to view a list of commands.
